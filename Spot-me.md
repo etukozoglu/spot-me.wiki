@@ -26,3 +26,20 @@ Le projet Spot-me permet de géolocaliser des événements, des bons plans, des 
 - Benchmark, SWOT, MOSCOW
 - Gestion de projet
 - A partir du moment où des fonctionnalités sont détaillées : maquetage, charte graphique (couleurs, iconographie, polices)
+
+## Conception et modélisation de la base de données
+
+
+### Dictionnaire des données
+
+#### Entité : spot
+
+| Attribut  |  Type |  Longueur / Précision | Obligatoire  | Exemple |
+|-------|---------------------------|--------------|-----------------|-----------|
+| **Nom** | Texte | 200 | Oui | Bowling des Dunes |
+| Description | Texte | 2000 | Non | Un super bowling entre amis |
+| Image | Texte | 100 | Non | 5039830-3059002028R4.png |
+| **Latitude** | Décimal | 9,6 | Oui | 48,8577289 |
+| **Longitude** | Décimal | 9,6 | Oui | 2,8577289 |
+
+
