@@ -83,3 +83,12 @@ CREATE TABLE t_spots(
 );
 
 ```
+
+### Script DML d'initialisation des données
+
+```sql
+DELETE FROM t_spots;
+
+INSERT INTO t_spots (spot_name, spot_lat, spot_lng) VALUES('Restaurant Emir', '34.040311', '5.290010');
+
+```
