@@ -64,3 +64,22 @@ CREATE TABLE t_spots(
 );
 ```
 
+## Implémentation de la base de données
+
+### Script DDL de mise en place de la base de données
+
+``` sql
+DROP TABLE IF EXISTS t_spots;
+
+CREATE TABLE t_spots(
+   id_spot INT GENERATED ALWAYS AS IDENTITY,  -- ~SERIAL - il va pas accepter INSERT INTO  --SMALL/BIG --droits
+   spot_name VARCHAR(200),
+   spot_lat DECIMAL(9,6),
+   spot_lng DECIMAL(9,6),
+   spot_desc VARCHAR(2000),
+   spot_img VARCHAR(60),
+   CONSTRAINT t_spot_pkey PRIMARY KEY (id_spot),
+   CONSTRAINT t_spot_ukey UNIQUE (spot_name, spot_lat, spot_lng)
+);
+
+```
