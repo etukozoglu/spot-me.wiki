@@ -4,8 +4,8 @@ Le projet Spot-me permet de géolocaliser des événements, des bons plans, des 
 
 ## Principales fonctionnalités
 
-- Créer un compte
-- S'authentifier
+- Créer un compte (visiteur)
+- S'authentifier (Anonyme)
 - Modifier son mot de passe
 - Ajouter des spots
 - Modifier des spots
@@ -13,3 +13,9 @@ Le projet Spot-me permet de géolocaliser des événements, des bons plans, des 
 - Accéder aux spots des autres utilisateurs
 - Ajouter des spots en favoris
 - Retrouver ses spots favoris
+
+## Acteurs du projet (rôles)
+
+- Spoter : un utilisateur authentifié et qui partage ses spots
+- Anonyme : un utilisateur enregistré et non authentifié
+- Visiteur : un utilisateur qui n'a pas encore créé de compte
