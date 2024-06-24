@@ -51,4 +51,17 @@ Le projet Spot-me permet de géolocaliser des événements, des bons plans, des 
 
 <img width="172" alt="image" src="https://github.com/etukozoglu/spot-me/assets/131680938/6f7ff7ba-1e45-4d24-a8fb-4ccdc6a4d8f2">
 
+### Modèle Physique des Données (MPD)
+
+``` txt
+CREATE TABLE t_spots(
+   spot_name VARCHAR(200),
+   spot_lat VARCHAR(50),
+   spot_lng VARCHAR(50),
+   spot_desc VARCHAR(2000),
+   spot_img VARCHAR(50),
+   PRIMARY KEY(spot_name, spot_lat, spot_lng)
+);
+
+```
 
