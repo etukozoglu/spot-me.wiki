@@ -53,7 +53,7 @@ Le projet Spot-me permet de géolocaliser des événements, des bons plans, des 
 
 ### Modèle Physique des Données (MPD)
 
-``` txt
+``` sql
 CREATE TABLE t_spots(
    spot_name VARCHAR(200),
    spot_lat DECIMAL(9,6),
