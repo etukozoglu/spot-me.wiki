@@ -10,6 +10,7 @@ Le projet Spot-me permet de géolocaliser des événements, des bons plans, des 
 - Ajouter des spots (Spoter)
 - Modifier des spots (Spoter)
 - Supprimer des spots (Spoter)
+- Consulter ses propres spots créés (Spoter)
 - Accéder aux spots des autres utilisateurs (tout le monde)
 - Ajouter des spots en favoris (Spoter)
 - Retrouver ses spots favoris (Spoter)
@@ -19,3 +20,9 @@ Le projet Spot-me permet de géolocaliser des événements, des bons plans, des 
 - Spoter (enregistré) : un utilisateur authentifié et qui partage ses spots
 - Anonyme : un utilisateur enregistré et non authentifié
 - Visiteur : un utilisateur qui n'a pas encore créé de compte
+
+## Divers
+- Persona : utilisateur idéal avec son identité, culture, objectifs et frustrustations
+- Benchmark, SWOT, MOSCOW
+- Gestion de projet
+- A partir du moment où des fonctionnalités sont détaillées : maquetage, charte graphique (couleurs, iconographie, polices)
