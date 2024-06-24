@@ -43,3 +43,14 @@ Le projet Spot-me permet de géolocaliser des événements, des bons plans, des 
 | **Longitude** | Décimal | 9,6 | Oui | 2,8577289 |
 
 
+### Modèle Conceptuel des Données (MCD)
+
+![image](https://github.com/etukozoglu/spot-me/assets/131680938/cf44f7d9-8ee7-497d-be16-c09423ce663e)
+
+
+### Modèle Logique des Données Relationnelles (MLD-R)
+
+<img width="959" alt="image" src="https://github.com/etukozoglu/spot-me/assets/131680938/4a8f0488-02f8-4249-bec9-4e9fd300426b">
+
+
+
