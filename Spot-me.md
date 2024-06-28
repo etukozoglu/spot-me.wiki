@@ -38,7 +38,7 @@ Le projet Spot-me permet de géolocaliser des événements, des bons plans, des 
 |-------|---------------------------|--------------|-----------------|-----------|
 | **Nom** | Texte | 200 | Oui | Bowling des Dunes |
 | Description | Texte | 2000 | Non | Un super bowling entre amis |
-| Image | Texte | 100 | Non | 5039830-3059002028R4.png |
+| Image | Texte | 41 | Non | 5039830-3059002028R4.png |
 | **Latitude** | Décimal | 9,6 | Oui | 48,8577289 |
 | **Longitude** | Décimal | 9,6 | Oui | 2,8577289 |
 
@@ -77,7 +77,7 @@ CREATE TABLE t_spots(
    spot_lat DECIMAL(9,6),
    spot_lng DECIMAL(9,6),
    spot_desc VARCHAR(2000),
-   spot_img VARCHAR(60),
+   spot_img VARCHAR(41),
    CONSTRAINT t_spot_pkey PRIMARY KEY (id_spot),
    CONSTRAINT t_spot_ukey UNIQUE (spot_name, spot_lat, spot_lng)
 );
