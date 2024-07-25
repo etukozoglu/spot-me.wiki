@@ -51,11 +51,11 @@ Le projet Spot-me permet de géolocaliser des événements, des bons plans, des 
 
 ### Modèle Conceptuel des Données (MCD)
 
-<img width="176" alt="image" src="https://github.com/etukozoglu/spot-me/assets/131680938/29d7cf59-ca55-4fbf-b958-5045412be3d5">
+<img width="689" alt="image" src="https://github.com/user-attachments/assets/e33bc848-cc3c-42de-b7b8-d28f2560544f">
 
 ### Modèle Logique des Données Relationnelles (MLD-R)
 
-<img width="172" alt="image" src="https://github.com/etukozoglu/spot-me/assets/131680938/6f7ff7ba-1e45-4d24-a8fb-4ccdc6a4d8f2">
+<img width="562" alt="image" src="https://github.com/user-attachments/assets/39c72034-b874-46cb-adfa-430887f178ae">
 
 ### Modèle Physique des Données (MPD)
 
