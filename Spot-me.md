@@ -42,6 +42,12 @@ Le projet Spot-me permet de géolocaliser des événements, des bons plans, des 
 | **Latitude** | Décimal | 9,6 | Oui | 48,8577289 |
 | **Longitude** | Décimal | 9,6 | Oui | 2,8577289 |
 
+#### Entité : catégorie
+
+| Attribut  |  Type |  Longueur / Précision | Obligatoire  | Exemple |
+|-------|---------------------------|--------------|-----------------|-----------|
+| **Nom** | Texte | 100 | Oui | Restaurant, Cinéma, Bar... |
+
 
 ### Modèle Conceptuel des Données (MCD)
 
