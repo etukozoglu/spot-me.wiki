@@ -76,27 +76,28 @@ CREATE TABLE t_spots(
 
 t_spot va référencer t_categories.
 
-``` sql
-DROP TABLE IF EXISTS t_spots;
+``` sqlDROP TABLE IF EXISTS t_spots;
+DROP TABLE IF EXISTS t_categories;
 
 CREATE TABLE t_categories (
+   id_category SMALLINT GENERATED ALWAYS AS IDENTITY
    category_name VARCHAR(100),
-   CONSTRAINT t_categories_pkey PRIMARY KEY (category_name)
+   CONSTRAINT t_categories_pkey PRIMARY KEY (id_category),
+   CONSTRAINT t_categories_ukey UNIQUE (category_name)
 );
 
 CREATE TABLE t_spots(
-   id_spot INT GENERATED ALWAYS AS IDENTITY,  -- ~SERIAL - il va pas accepter INSERT INTO  --SMALL/BIG --droits
-   spot_name VARCHAR(200),
-   spot_lat DECIMAL(9,6),
-   spot_lng DECIMAL(9,6),
+   id_spot INT GENERATED ALWAYS AS IDENTITY
+   spot_name VARCHAR(200) NOT NULL,
+   spot_lat DECIMAL(9,6) NOT NULL,
+   spot_lng DECIMAL(9,6) NOT NULL,
    spot_desc VARCHAR(2000),
-   spot_img VARCHAR(41),
-   category_name VARCHAR(100),
-   CONSTRAINT t_spot_pkey PRIMARY KEY (id_spot),
-   CONSTRAINT t_spot_ukey UNIQUE (spot_name, spot_lat, spot_lng)
-   CONSTRAINT t_spot_categories_fkey FOREIGN KEY (category_name) REFERENCES t_categories(categorie_name)
+   spot_img VARCHAR(60),
+   spot_category_id SMALLINT, --mettre id c'est conventionnel
+   CONSTRAINT t_spots_pkey PRIMARY KEY (id_spot),
+   CONSTRAINT t_spots_ukey UNIQUE (spot_name, spot_lat, spot_lng)
+   CONSTRAINT t_spots_categories_fkey FOREIGN KEY (spot_category_id) REFERENCES t_categories(id_category)
 );
-
 
 ```
 
